@@ -1,2 +1,5 @@
-# app-note-yar-fa-1405
-دانلود اپ یادداشت‌یار — مدیریت یادداشت فارسی
+# اپ یادداشت‌یار
+
+۱۳ آذر ۱۴۰۵
+
+https://beig-rules.github.io/app-note-yar-fa-1405/
